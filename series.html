@@ -276,12 +276,13 @@ a{color:inherit;text-decoration:none}
 /* ---------- مشغل الحلقات جوّه الصفحة ---------- */
 .eps{gap:18px}
 .ep-item{display:block}
-.ep-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:9px 0 0 2px}
+.ep-links{display:flex;flex-wrap:nowrap;align-items:center;gap:7px;margin:9px 0 0 2px}
+@media (max-width:400px){.ep-links{gap:6px}}
 .ep-link{
   display:inline-flex;align-items:center;gap:6px;font-family:inherit;
   font-size:.74rem;font-weight:800;line-height:1;
   color:rgba(255,255,255,.74);background:rgba(255,255,255,.05);
-  border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:7px 11px;
+  border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:7px 10px;white-space:nowrap;
   text-decoration:none;cursor:pointer;appearance:none;-webkit-appearance:none;
   transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease);
 }
@@ -289,6 +290,7 @@ a{color:inherit;text-decoration:none}
 .ep-link:hover,.ep-link:focus-visible{color:var(--gold);border-color:rgba(254,214,0,.45);background:rgba(254,214,0,.1)}
 .ep-link-play{color:var(--gold);border-color:rgba(254,214,0,.34);background:rgba(254,214,0,.08)}
 .ep-link-play svg{margin-inline-start:1px}
+@media (max-width:400px){.ep-link{padding:6px 8px;font-size:.69rem;gap:5px}.ep-link svg{width:11px;height:11px}}
 
 button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none;-webkit-appearance:none;cursor:pointer}
 .ep-len{
@@ -381,10 +383,8 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
         </button>
         <div class="ep-links">
           <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/promo.mp4" data-ep="الإعلان" data-title="الإعلان الرسمي للسلسلة"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> شغّلها هنا</button>
+          <a class="ep-link" href="https://www.instagram.com/reel/DhLLDYexGiY/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg> انستجرام</a>
           <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7721400263705152788" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> تيك توك</a>
-          <!-- مكان انستجرام (promo): لما يتأكد اللينك، شيل التعليق وحط العنوان مكان INSTAGRAM_URL
-          <a class="ep-link" href="INSTAGRAM_URL" target="_blank" rel="noopener">انستجرام</a>
-          -->
         </div>
         </div>
         <div class="ep-item">
@@ -402,10 +402,8 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
         </button>
         <div class="ep-links">
           <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/ep1.mp4" data-ep="الحلقة 1" data-title="5 أخطاء في السباحة الحرة"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> شغّلها هنا</button>
+          <a class="ep-link" href="https://www.instagram.com/reel/DhNJXPAxOHe/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg> انستجرام</a>
           <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7721682935966895381" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> تيك توك</a>
-          <!-- مكان انستجرام (ep1): لما يتأكد اللينك، شيل التعليق وحط العنوان هنا
-          <a class="ep-link" href="INSTAGRAM_URL" target="_blank" rel="noopener"> انستجرام</a>
-          -->
         </div>
         </div>
         <div class="ep-item">
@@ -423,10 +421,8 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
         </button>
         <div class="ep-links">
           <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/ep2.mp4" data-ep="الحلقة 2" data-title="بتشرق في المية وانت بتاخد نفسك؟"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> شغّلها هنا</button>
+          <a class="ep-link" href="https://www.instagram.com/reel/DhP7PZKRglo/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg> انستجرام</a>
           <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7722087393150373141" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> تيك توك</a>
-          <!-- مكان انستجرام (ep2): لما يتأكد اللينك، شيل التعليق وحط العنوان هنا
-          <a class="ep-link" href="INSTAGRAM_URL" target="_blank" rel="noopener"> انستجرام</a>
-          -->
         </div>
         </div>
         </div>
