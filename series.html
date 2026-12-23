@@ -290,8 +290,10 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
 @supports (height:100dvh){.sp video{width:min(100vw,calc(100dvh * 9 / 16));max-height:100dvh}}
 .sp-cap{
   position:absolute;top:calc(14px + env(safe-area-inset-top));inset-inline:0;z-index:2;
-  text-align:center;padding:0 62px;font-size:.82rem;font-weight:800;color:var(--gold);
-  text-shadow:0 2px 10px rgba(0,0,0,.65);pointer-events:none;
+  width:fit-content;max-width:calc(100vw - 132px);margin-inline:auto;
+  text-align:center;padding:5px 14px;border-radius:999px;
+  background:rgba(8,25,42,.66);border:1px solid rgba(254,214,0,.3);backdrop-filter:blur(6px);
+  font-size:.78rem;font-weight:800;line-height:1.6;color:var(--gold);pointer-events:none;
 }
 .sp-btn{
   position:absolute;z-index:3;width:42px;height:42px;border-radius:50%;
