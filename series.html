@@ -274,6 +274,22 @@ a{color:inherit;text-decoration:none}
 }
 
 /* ---------- مشغل الحلقات جوّه الصفحة ---------- */
+.eps{gap:18px}
+.ep-item{display:block}
+.ep-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:9px 0 0 2px}
+.ep-link{
+  display:inline-flex;align-items:center;gap:6px;font-family:inherit;
+  font-size:.74rem;font-weight:800;line-height:1;
+  color:rgba(255,255,255,.74);background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.13);border-radius:999px;padding:7px 11px;
+  text-decoration:none;cursor:pointer;appearance:none;-webkit-appearance:none;
+  transition:background .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease);
+}
+.ep-link svg{width:12px;height:12px;flex:0 0 auto}
+.ep-link:hover,.ep-link:focus-visible{color:var(--gold);border-color:rgba(254,214,0,.45);background:rgba(254,214,0,.1)}
+.ep-link-play{color:var(--gold);border-color:rgba(254,214,0,.34);background:rgba(254,214,0,.08)}
+.ep-link-play svg{margin-inline-start:1px}
+
 button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none;-webkit-appearance:none;cursor:pointer}
 .ep-len{
   position:absolute;left:6px;bottom:6px;z-index:2;
@@ -350,6 +366,7 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
           <h3 id="freestyle-t">سباحة حرة</h3>
         </div>
         <div class="eps">
+        <div class="ep-item">
         <button class="ep" type="button" data-vid="assets/video/sahahly/promo.mp4" data-ep="الإعلان" data-title="الإعلان الرسمي للسلسلة">
           <span class="ep-cover">
             <img src="assets/img/sahahly/ad.jpg" width="720" height="1280" alt="الإعلان الرسمي لسلسلة صحّحلي" fetchpriority="high">
@@ -360,11 +377,17 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
             <span class="ep-num">الإعلان</span>
             <span class="ep-title">الإعلان الرسمي للسلسلة</span>
             <span class="ep-desc">فكرة السلسلة، وإيه اللي مستنيك فيها.</span>
-            <span class="ep-cta">شوف الإعلان هنا
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
-            </span>
           </span>
         </button>
+        <div class="ep-links">
+          <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/promo.mp4" data-ep="الإعلان" data-title="الإعلان الرسمي للسلسلة"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> شغّلها هنا</button>
+          <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7721400263705152788" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> تيك توك</a>
+          <!-- مكان انستجرام (promo): لما يتأكد اللينك، شيل التعليق وحط العنوان مكان INSTAGRAM_URL
+          <a class="ep-link" href="INSTAGRAM_URL" target="_blank" rel="noopener">انستجرام</a>
+          -->
+        </div>
+        </div>
+        <div class="ep-item">
         <button class="ep" type="button" data-vid="assets/video/sahahly/ep1.mp4" data-ep="الحلقة 1" data-title="5 أخطاء في السباحة الحرة">
           <span class="ep-cover">
             <img src="assets/img/sahahly/ep1.jpg" width="720" height="1280" alt="الحلقة الأولى: 5 أخطاء في السباحة الحرة" loading="lazy">
@@ -375,11 +398,17 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
             <span class="ep-num">الحلقة 1</span>
             <span class="ep-title">5 أخطاء في السباحة الحرة</span>
             <span class="ep-desc">الأخطاء اللي بتضيّع مجهودك، والصح في كل واحد فيهم.</span>
-            <span class="ep-cta">شوف الحلقة هنا
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
-            </span>
           </span>
         </button>
+        <div class="ep-links">
+          <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/ep1.mp4" data-ep="الحلقة 1" data-title="5 أخطاء في السباحة الحرة"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> شغّلها هنا</button>
+          <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7721682935966895381" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> تيك توك</a>
+          <!-- مكان انستجرام (ep1): لما يتأكد اللينك، شيل التعليق وحط العنوان هنا
+          <a class="ep-link" href="INSTAGRAM_URL" target="_blank" rel="noopener"> انستجرام</a>
+          -->
+        </div>
+        </div>
+        <div class="ep-item">
         <button class="ep" type="button" data-vid="assets/video/sahahly/ep2.mp4" data-ep="الحلقة 2" data-title="بتشرق في المية وانت بتاخد نفسك؟">
           <span class="ep-cover">
             <img src="assets/img/sahahly/ep2.jpg" width="720" height="1280" alt="الحلقة التانية: بتشرق في المية وانت بتاخد نفسك؟" loading="lazy">
@@ -390,11 +419,16 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
             <span class="ep-num">الحلقة 2</span>
             <span class="ep-title">بتشرق في المية وانت بتاخد نفسك؟</span>
             <span class="ep-desc">إتقان النفس الجانبي: الغلط اللي بيمنعك تتنفس صح، والصح بتاعه.</span>
-            <span class="ep-cta">شوف الحلقة هنا
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg>
-            </span>
           </span>
         </button>
+        <div class="ep-links">
+          <button class="ep-link ep-link-play" type="button" data-vid="assets/video/sahahly/ep2.mp4" data-ep="الحلقة 2" data-title="بتشرق في المية وانت بتاخد نفسك؟"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5-11-6.5Z"/></svg> شغّلها هنا</button>
+          <a class="ep-link" href="https://www.tiktok.com/@serag_ghaitah/video/7722087393150373141" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.8a5.4 5.4 0 0 1-3.4-1.2v9.3a5.6 5.6 0 1 1-5.6-5.6c.3 0 .6 0 .9.1v2.9a2.7 2.7 0 1 0 1.9 2.6V2h2.9a5.4 5.4 0 0 0 5.4 5.1v2.9c-.7 0-1.4-.1-2.1-.4Z"/></svg> تيك توك</a>
+          <!-- مكان انستجرام (ep2): لما يتأكد اللينك، شيل التعليق وحط العنوان هنا
+          <a class="ep-link" href="INSTAGRAM_URL" target="_blank" rel="noopener"> انستجرام</a>
+          -->
+        </div>
+        </div>
         </div>
       </section>
 
@@ -633,7 +667,7 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
       prevBtn=document.getElementById('sp-prev'), nextBtn=document.getElementById('sp-next');
   if(!sp||!v) return;
   var cards=[], idx=0;
-  function collect(){ cards=[].slice.call(document.querySelectorAll('button.ep[data-vid]')); }
+  function collect(){ cards=[].slice.call(document.querySelectorAll('.ep[data-vid]')); }
   function lock(on){ document.documentElement.style.overflow = on ? 'hidden' : '';
     document.body.style.overflow = on ? 'hidden' : ''; }
   function load(i){
@@ -645,12 +679,17 @@ button.ep{width:100%;font:inherit;color:inherit;text-align:start;appearance:none
     cap.textContent=b.getAttribute('data-ep')+' — '+b.getAttribute('data-title');
     var p=v.play(); if(p&&p.catch) p.catch(function(){});
   }
-  function open(b){ collect(); var i=cards.indexOf(b);
+  function indexOf(b){
+    var vid=b.getAttribute('data-vid'), i;
+    for(i=0;i<cards.length;i++){ if(cards[i].getAttribute('data-vid')===vid) return i; }
+    return -1;
+  }
+  function open(b){ collect(); var i=indexOf(b);
     sp.hidden=false; lock(true); load(i<0?0:i); closeBtn.focus({preventScroll:true}); }
   function close(){ sp.hidden=true; try{v.pause();}catch(e){} v.removeAttribute('src');
     try{v.load();}catch(e){} lock(false); }
   document.addEventListener('click',function(e){
-    var b=e.target && e.target.closest ? e.target.closest('button.ep[data-vid]') : null;
+    var b=e.target && e.target.closest ? e.target.closest('button[data-vid]') : null;
     if(b){ e.preventDefault(); open(b); }
   });
   closeBtn.addEventListener('click',close);
